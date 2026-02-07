@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(to left,#d9e1f1,#8fb3e2,#31487a,#1e2e4f,#192338);
+  color: #333;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #444;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #4f46e5;
+  
+}
+
+.logout {
+  color: #dc2626;
+}
+
+
+.hero {
+  height: 80vh;
+  background-image: url(https://thumbs.dreamstime.com/b/scenic-panoramic-overview-harbor-calanques-national-park-beautiful-horizontal-travel-destination-postcard-poster-banner-139582285.jpg);
+  color: white;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.hero-btn {
+  padding: 12px 25px;
+  background: white;
+  color: #4f46e5;
+  text-decoration: none;
+  border-radius: 25px;
+ 
+}
+
+
+
+.places {
+  padding: 60px;
+  text-align: center;
+}
+
+.places h2 {
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 
+  transform 0.6s ease,
+  box-shadow 0.6 ease
+  
+}
+
+.card:hover {
+ 
+ 
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content span {
+  display: block;
+  margin-top: 10px;
+  color: #6366f1;
+  font-weight: 500;
+}
+
+
+.auth {
+  padding: 60px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.auth form {
+  max-width: 350px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.auth button {
+  padding: 12px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.signup {
+  background: #f1f5ff;
+}
+
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #111827;
+  color: #c7d2fe;
+}
+.raku{
+  background-color: #000000;
+  color: #f1f5ff;
+  border-radius: 5px;
+}
+.mii{
+  background-color: #050d1d;
+  color: rgb(255, 255, 255);
+  height: 25px;
+  width: 500px;
+  padding: 3px;
+  border-radius: 5px;
+  border: 1px solid rgb(8, 47, 114);
+  font-style: initial;
+
+
+}
+.mii:hover{
+  background-color: #1c52c7;
+}

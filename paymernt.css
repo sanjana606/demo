@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #000000, #6d90b0,#afc2d4,#f1f5f8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-container {
+  background: #ffffff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.payment-container h2 {
+  color: #0a2540;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.payment-box h3 {
+  margin: 15px 0 10px;
+  color: #1e90ff;
+  font-size: 16px;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #1e90ff;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #1e90ff, #4facfe);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.divider {
+  margin: 20px 0;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.other-methods {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.method-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #1e90ff;
+  background: #f4f8fc;
+  color: #1e90ff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.method-btn:hover {
+  background: #1e90ff;
+  color: #fff;
+}
